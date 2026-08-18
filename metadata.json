@@ -1,0 +1,10 @@
+{
+  "name": "Remix SAFESTEP - Golden Hour Emergency Response System",
+  "description": "Rapid citizen and responder emergency incident management, golden hour triage, live responder tracking, and verified first aid response system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
